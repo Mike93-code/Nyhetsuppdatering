@@ -1,63 +1,58 @@
-# Daglig Nyhetsbriefing — 5 juni 2026
+# Daglig Omvärldsanalys — 2026-06-26
 
-> Analyserat av Claude · Källor: Columbia CGEP, CNBC, Fortune, ECB, Riksbanken, Investing.com
+> Analyserat av Claude · Källor: ECB, Foreign Policy, Columbia SIPA/CGEP, IEEFA, White House, Gunderson Dettmer, King & Spalding, LLM Stats, Trading Economics
 
 ---
 
 ## 1. Geopolitik
 
 ### Mellanöstern
-- 🔴 **[SIGNAL]** USA-Iran-kriget är inne på dag 80 — Hormuzsundet fortsatt blockerat, ~1 500 oljefartyg instängda i Persiska viken. Oxford Energy prognosticerar förlust på >2 miljarder fat olja vid årets slut. *(Columbia CGEP, GuruFocus)*
-- 🔴 **[SIGNAL]** Kina utfärdade i maj 2026 en blockordning som förbjuder kinesiska enheter att följa USA:s sanktioner mot fem oljeraffinaderier — ett tydligt geostrategiskt motdrag. *(Time / The Diplomat)*
-- 🟡 **[BRUS]** Trump hävdar att han "bröt OPEC" efter UAE:s utträde ur kartellen — politisk retorik; UAE:s produktion är begränsad och OPEC+ fortsätter operera. *(Pilotenergy, GuruFocus)*
+- 🔴 **[SIGNAL]** USA och Iran signerade ett MOU om 60-dagars eldupphör med planerat återöppnande av Hormuzsundet (ikraftträdande 19 juni, dag 109 av konflikten). Potentiell de-eskalering — men utfallet osäkert och marknaden priser in hög risk. ([Foreign Policy, 2026-06-24](https://foreignpolicy.com/2026/06/24/iran-war-middle-east-us-china-military-economy-diplomacy/))
+- 🔴 **[SIGNAL]** Katars LNG-infrastruktur skadad — kumulativ LNG-bortfall estimerat till ~120 bcm 2026–2030. Påverkar europeisk gasförsörjning strukturellt under flera år. ([IEEFA](https://ieefa.org/impact-middle-east-crisis-global-energy-markets))
+- 🟡 **[BRUS]** Oljepriserna gav kortvarigt andrum efter eldupphörsbeskedet men vände snabbt — dagliga prisrörelser är brus; Hormuz-utfallet är signalen. ([Reuters](https://www.facebook.com/Reuters/posts/the-respite-for-oil-markets-was-brief-after-a-ceasefire-in-the-middle-east-was-a/1516070340383693/))
 
 ### USA–Kina
-- 🔴 **[SIGNAL]** Kinas strategiska oljereserver och snabba pivot mot förnybar energi (GCL Energy +48 %, CATL +15 % sedan krigets start) minskar Pekings sårbarhet för Hormuz-chocken — Kinas tillväxtpåverkan bedöms som begränsad. *(Columbia CGEP / The Diplomat)*
+- 🔴 **[SIGNAL]** Mellanösternkonflikten fördjupar USA–Kina-klyftan: USA utökar LNG-export till Asien (IEA: 4,2 mb/d oljeexport 2026) och militär närvaro, medan Kina aktiverar licensregim för export av sällsynta jordartsmetaller som ekonomiskt motdrag. ([Columbia SIPA/CGEP](https://www.energypolicy.columbia.edu/implications-of-the-conflict-in-the-middle-east-for-chinas-energy-security/))
+- 🔴 **[SIGNAL]** Kinas strategiska oljelager bedöms klara månaders avbrott i Mellanösternimport; långvarigt LNG-bortfall från Qatar ökar attraktionskraften för Power of Siberia 2 från Ryssland — stärker Moskvas förhandlingsposition. ([Columbia SIPA/CGEP](https://www.energypolicy.columbia.edu/implications-of-the-conflict-in-the-middle-east-for-chinas-energy-security/))
+- 🟡 **[BRUS]** Förnybar energi accelererar som svar på fossila störningar (solenergibolag i Filippinerna och Indien stiger kraftigt). Strukturellt positivt men ger ingen omedelbar marknadssignal. ([Pilot Energy](https://pilotenergy.com/blog/how-middle-east-geopolitics-could-reshape-global-energy-prices-in-q2-2026))
 
 ---
 
 ## 2. Artificiell Intelligens
 
 ### Produktlanseringar
-- 🔴 **[SIGNAL]** Microsoft och Google har lanserat konkurrerande AI-kodningsmodeller riktade direkt mot Anthropic och OpenAI — kapprustningen i "coding AI" eskalerar. *(CNBC, 1 juni 2026)*
-- 🟡 **[SIGNAL]** OpenAI lanserade realtids-audio/översättningsmodeller för agenter samt en självbetjäningsannonsplattform inuti ChatGPT — ny affärsmodell öppnas. *(BuildFastWithAI, 1 juni 2026)*
-- 🟡 **[BRUS]** Anthropic utvidgar Project Glasswing (cybersäkerhet) till ~150 organisationer i 15+ länder — viktigt på sikt men inga nya modellkapaciteter. *(Investing.com)*
+- 🔴 **[SIGNAL]** Anthropic lanserade Claude Fable 5 och Mythos 5 (9 juni) — betydande kapabilitetslyft. USA utfärdade dock exportkontrolldirektiv 12 juni av nationella säkerhetsskäl och Anthropic stängde av modellerna globalt. Skapar prejudikat för statlig kontroll av frontier-modeller. ([LLM Stats](https://llm-stats.com/ai-news))
+- 🟡 **[BRUS]** Google DeepMind lanserade Gemini 3.5 Pro (2M-token context, "Deep Think"-läge) och Flash; Apple lanserade ombyggd Siri AI med Apple Intelligence. Kapabilitetsökningar men inkrementella steg. ([DevFlokers](https://www.devflokers.com/blog/ai-tech-news-model-releases-june-2026))
+- 🟡 **[BRUS]** Qualcomm i tidiga samtal om förvärv av Tenstorrent (8–10 mdr USD) — strategiskt för AI-chip-konsolidering kring RISC-V, men ännu ej bekräftat. ([LLM Stats](https://llm-stats.com/ai-news))
 
-### Regulatoriskt
-- 🔴 **[SIGNAL]** Anthropic stänger finansieringsrunda till $965 Mdr värdering (>OpenAI:s $852 Mdr) och har lämnat in konfidentiell IPO-ansökan — markerar ny era för AI-bolag på börsen. *(Investing.com)*
-- 🔴 **[SIGNAL]** EU AI Act: transparenskrav och regler för högrisk-AI börjar gälla 2 augusti 2026; EU-kommissionen har parallellt förenklat regler för att stimulera innovation. *(EC Digital Strategy)*
-- 🟡 **[BRUS]** Colorados AI-lag (SB 24-205) träder i kraft 30 juni 2026 — relevant för USA-verksamma bolag men begränsad global räckvidd. *(Wilson Sonsini)*
+### Regulatoriska nyheter
+- 🔴 **[SIGNAL]** EU AI Act börjar tillämpas fullt ut 2 augusti 2026 för högrisk-AI-system; modeller tränade på >10²⁵ FLOP får extra transparens- och utvärderingskrav. Böter upp till 35 MEUR eller 7% av global omsättning. ([Gunderson Dettmer](https://www.gunder.com/en/news-insights/insights/2026-ai-laws-update-key-regulations-and-practical-guidance))
+- 🔴 **[SIGNAL]** Colorados AI-konsumentskyddslag träder i kraft 30 juni 2026 — krav på riskhanteringsprogram, konsekvensanalyser och överklaganderätt för högrisk-AI i vård, finans, juridik m.fl. Mönster för fler delstater. ([King & Spalding](https://www.kslaw.com/news-and-insights/new-state-ai-laws-are-effective-on-january-1-2026-but-a-new-executive-order-signals-disruption))
+- 🟡 **[BRUS]** Vita husest executive order om "Advanced AI Innovation and Security" betonar USA:s ledarskap och minskad regulatorisk börda. Politisk signal — ännu inga bindande regler. ([White House](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/))
 
 ---
 
 ## 3. Makroekonomi
 
-### Energipriser
-- 🔴 **[SIGNAL]** Brent råolja: **$95,25/fat** (5 juni 2026, +0,23 % dag/dag) — geopolitisk riskpremie kvarstår, men diplomatiska signaler om Hormuz tyngde priset -3 % igår. *(Fortune, Trading Economics)*
+### ECB / Fed / Riksbanken
+- 🔴 **[SIGNAL]** ECB höjde alla tre styrräntorna med 25 bp den 17 juni 2026 — inlåningsräntan nu 2,25%. Första höjningen sedan 2023, driven av Mellanöstern-inflationen. ECB projicerar HIKP på 3,0% 2026, BNP-tillväxt på 0,8%. ([ECB, 2026-06-11](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html))
+- 🔴 **[SIGNAL]** Riksbanken höll styrräntan på 1,75% i juni men höjde tonläget kring inflationsrisker och signalerar möjlig höjning senare 2026. Svag inhemsk konjunktur möter externa prisutbudsstörningar. ([Trading Economics](https://tradingeconomics.com/sweden/interest-rate))
+- 🟡 **[BRUS]** ECB:s tillväxtprognoser (0,8% → 1,2% → 1,5% för 2026–28) bekräftar lågkonjunkturbilden. Välkänd konsensus — inget nytt i sifforna.
 
-### Centralbanker
-- 🔴 **[SIGNAL]** **Riksbanken** håller styrräntan på **1,75 %** för femte mötet i rad — inflation under mål, makrodata svagare än mars-prognosen. Riksbanken avvaktar. *(Trading Economics, Riksbanken)*
-- 🔴 **[SIGNAL]** **ECB** förväntas höja med totalt 50 bp i juni och september — energiinflation drivet av Mellanöstern-kriget trycker upp inflationsprognosen till 2,6 % för 2026, medan BNP-tillväxtprognosen sänkts till **0,9 %**. *(ECB, Morningstar)*
+### Oljepriser / Energi
+- 🔴 **[SIGNAL]** Energiinflation är nu den primära drivkraften bakom ECB:s räntehöjning — råvarumarknader och centralbankspolitik direkt sammankopplade på ett sätt vi inte sett sedan 2022. Avgörande för ränte- och kreditstrategi. ([ECB projections](https://www.ecb.europa.eu/press/projections/html/index.en.html))
+- 🟡 **[BRUS]** Riksbankens baslinje förutsätter normaliserade oljepriser. Om Hormuz-MOU håller kan inflationsbilden vända snabbt — men scenariot är högosäkert. ([Trading Economics – Sweden](https://tradingeconomics.com/sweden/interest-rate))
 
 ---
 
 ## Signalöversikt
 
-| Kategori | Viktigaste signal | Tidsperspektiv |
+| Kategori | Viktigaste signal idag | Tidsperspektiv |
 |---|---|---|
-| Geopolitik | Hormuz blockerat → global energiomvandling | 6–18 månader |
-| AI | Kapprusning i kodnings-AI + Anthropic IPO-förberedelse | 3–12 månader |
-| Makro | ECB höjer trots svag tillväxt = stagflationsrisk | 2–6 månader |
+| Geopolitik | USA–Iran MOU = möjlig Hormuz-öppning, men LNG-skada strukturell | 3–18 månader |
+| AI | Exportkontroll av Fable 5 = ny era för statlig frontier-modellkontroll | 6–24 månader |
+| Makro | ECB höjer första gången sedan 2023 — energiinflation driver räntepolitiken | 2–6 månader |
 
 ---
 
-*Källa-lista:*
-- [Columbia CGEP – Mellanöstern & Kinas energisäkerhet](https://www.energypolicy.columbia.edu/implications-of-the-conflict-in-the-middle-east-for-chinas-energy-security/)
-- [GuruFocus – Oljeleveransstörningar](https://www.gurufocus.com/news/8895580/middle-east-oil-supply-faces-major-disruptions-amid-geopolitical-tensions)
-- [The Diplomat – Kina & förnybar energi](https://thediplomat.com/2026/04/will-conflict-in-the-middle-east-boost-chinas-renewable-energy-sector/)
-- [CNBC – Microsoft/Google vs Anthropic/OpenAI](https://www.cnbc.com/2026/06/01/microsoft-and-google-take-on-anthropic-and-openai-in-ai-coding-models.html)
-- [Investing.com – Anthropic $965 Mdr](https://www.investing.com/analysis/anthropic-mythos-expansion-opens-a-new-ai-cybersecurity-market-200681377)
-- [EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
-- [Fortune – Oljepris 1–3 juni 2026](https://fortune.com/article/price-of-oil-06-03-2026/)
-- [ECB räntebeslut mars 2026](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html)
-- [Sveriges Riksbank – räntekalender](https://www.riksbank.se/en-gb/press-and-published/calendar/)
+*Genererad: 2026-06-26 · Nästa uppdatering: 2026-06-27*
